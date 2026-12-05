@@ -11,6 +11,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icone/favicon.png">
 <link rel="apple-touch-icon" href="/icone/apple-touch-icon.png">
+<script>if(navigator.standalone||matchMedia("(display-mode: standalone)").matches)document.documentElement.classList.add("standalone")</script>
 <title>Cena di stasera · Travel Guido</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
@@ -97,6 +98,7 @@ footer a{color:inherit}
 @media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.notes{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:720px){.hero .in{grid-template-columns:minmax(0,1fr)}.list{grid-template-columns:minmax(0,1fr)}.fig{height:220px}form{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr) 2.5em}.row .bar{grid-column:1/-1;grid-row:2}}
 @media(prefers-reduced-motion:reduce){.vote summary::after{transition:none}}
+.standalone .hero,.standalone header{padding-top:calc(max(env(safe-area-inset-top),50px) + 22px)!important}
 </style>
 </head>
 <body>

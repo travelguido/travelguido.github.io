@@ -12,6 +12,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icone/favicon.png">
 <link rel="apple-touch-icon" href="/icone/apple-touch-icon.png">
+<script>if(navigator.standalone||matchMedia("(display-mode: standalone)").matches)document.documentElement.classList.add("standalone")</script>
 <title>Travel Guido</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
@@ -36,6 +37,7 @@ h2{font:400 26px/1.1 "Young Serif",Georgia,serif;margin:0 0 16px}
 .card:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
 .soon{color:var(--soft);font-size:15px;margin:18px 0 0}
 footer{color:var(--soft);font-size:14px;padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+.standalone .hero,.standalone header{padding-top:calc(max(env(safe-area-inset-top),50px) + 22px)!important}
 </style>
 </head>
 <body>
@@ -49,6 +51,11 @@ footer{color:var(--soft);font-size:14px;padding-bottom:calc(32px + env(safe-area
   <div class="in">
     <h2>In programma</h2>
     <div class="cards">
+      <a class="card" href="/aperitivo/">
+        <img src="/aperitivo/img/bulla-0.jpg" alt="">
+        <span><span class="new">Oggi 19:00</span><b>Aperitivo da Bulla</b><small>Tapas e vermut a 5 minuti dall'hotel</small></span>
+        <span class="go" aria-hidden="true">›</span>
+      </a>
       <a class="card" href="/cena/">
         <img src="/cena/img/no20-0.jpg" alt="">
         <span><span class="new">Si vota</span><b>Cena di sabato 5</b><small>Dieci posti vicino all'hotel, scegliete voi</small></span>

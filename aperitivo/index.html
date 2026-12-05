@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#d6006f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Travel Guido">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icone/favicon.png">
+<link rel="apple-touch-icon" href="/icone/apple-touch-icon.png">
+<script>if(navigator.standalone||matchMedia("(display-mode: standalone)").matches)document.documentElement.classList.add("standalone")</script>
+<title>Aperitivo da Bulla · Travel Guido</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#170b13);--ink:light-dark(#1c1016,#f8eef3);--soft:light-dark(#6b5862,#c9b4c0);--rosa:#d6006f;--verde:light-dark(#0f5a3e,#5fd1a0);--oro:#ffa51f;--card:light-dark(#fff5fa,#241520);--line:light-dark(#efd3e1,#3d2534);--walk:light-dark(#e3f3ea,#14301f)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--rosa)}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--rosa);color:#fff;padding-top:max(clamp(28px,4vw,56px),env(safe-area-inset-top))}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.home{color:#fff;font-weight:800;text-decoration:none;font-size:15px;display:inline-block;margin-bottom:14px;opacity:.9}
+h1{font:400 clamp(34px,5vw,52px)/1.05 "Young Serif",Georgia,serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font:400 clamp(26px,3vw,34px)/1.1 "Young Serif",Georgia,serif;margin:0 0 6px;text-wrap:balance}
+h3{font:400 22px/1.15 "Young Serif",Georgia,serif;margin:0}
+.lead{font-size:17px;margin:14px 0 0;max-width:60ch}
+.facts{display:grid;gap:8px;font-size:15px}
+.facts div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.35);padding-top:8px}
+.facts b{font-weight:600;white-space:nowrap}
+.strip{background:var(--card);border-bottom:1px solid var(--line)}
+.fig{position:relative;height:250px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:Figtree,system-ui,sans-serif;paint-order:stroke;stroke:var(--card);stroke-width:4px}
+.cap{color:var(--soft);font-size:14px;margin:8px 0 0}
+.sub{color:var(--soft);margin:0 0 22px;max-width:70ch}
+.vote{border:2px solid var(--rosa);border-radius:14px;margin:0 0 32px;background:var(--card)}
+.vote summary{cursor:pointer;padding:16px 20px;font-weight:800;font-size:18px;color:var(--rosa);list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.vote summary::-webkit-details-marker{display:none}
+.vote summary::after{content:"▾";font-size:20px;transition:transform .2s}
+.vote[open] summary::after{transform:rotate(180deg)}
+.vbody{padding:0 20px 20px;display:grid;gap:18px}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) auto;gap:12px;align-items:end}
+label{display:grid;gap:4px;font-size:14px;font-weight:600}
+input,select,button{font:inherit;font-size:16px;min-height:44px;border-radius:10px}
+input,select{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 12px;width:100%}
+input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible,.slides:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+button{border:0;background:var(--rosa);color:#fff;font-weight:800;padding:0 22px;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+.msg{font-size:15px;color:var(--soft);margin:0}
+.msg button{background:none;color:var(--rosa);padding:0;min-height:0;font-size:15px;text-decoration:underline}
+.res{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 2.5em;gap:12px;align-items:center;font-size:15px}
+.bar{height:22px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--rosa);border-radius:6px}
+.row b{text-align:right}
+.who{grid-column:1/-1;color:var(--soft);font-size:14px;margin-top:-6px}
+.top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.t{border-radius:14px;padding:20px;background:var(--verde);color:light-dark(#fff,#08251a)}
+.t:nth-child(2){background:var(--rosa);color:#fff}
+.t:nth-child(3){background:var(--oro);color:#2a1700}
+.t p{margin:8px 0 0}
+.t .n{font:400 44px/1 "Young Serif",Georgia,serif;opacity:.9}
+.t a{color:inherit;font-weight:600;display:inline-block;margin-top:12px}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.c{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg);display:grid;align-content:start}
+.cb{padding:16px 20px 20px;display:grid;gap:8px}
+.ch{display:flex;gap:12px;align-items:baseline}
+.num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--rosa);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px}
+.kind{color:var(--soft);font-size:14px;margin:2px 0 0}
+.c p{margin:0}
+.show{position:relative;background:#111}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:16/9}
+.slides::-webkit-scrollbar{display:none}
+.slides img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;padding:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:22px;display:grid;place-items:center}
+.prev{left:8px}.next{right:8px}
+.dots{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.dots span{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5)}
+.dots span.on{background:#fff}
+.pp{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap;background:var(--card);border-radius:10px;padding:10px 14px;margin-top:4px}
+.pp b{font:400 24px/1 "Young Serif",Georgia,serif;color:var(--rosa);white-space:nowrap}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;margin:4px 0 0;font-size:15px}
+dt{color:var(--soft)}
+dd{margin:0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--walk);color:var(--verde);margin-right:6px}
+.tag.warn{background:light-dark(#fff1dc,#3a2608);color:light-dark(#8a4b00,#ffc46b)}
+.links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:15px;font-weight:600}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid var(--line)}
+.notes p{margin:6px 0 0;color:var(--soft)}
+footer{background:var(--verde);color:light-dark(#fff,#08251a);font-size:14px}
+footer a{color:inherit}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.notes{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.hero .in{grid-template-columns:minmax(0,1fr)}.list{grid-template-columns:minmax(0,1fr)}.fig{height:220px}form{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr) 2.5em}.row .bar{grid-column:1/-1;grid-row:2}}
+@media(prefers-reduced-motion:reduce){.vote summary::after{transition:none}}
+.one{max-width:720px}
+.mapbtn{display:inline-flex;align-items:center;gap:8px;background:var(--rosa);color:#fff;text-decoration:none;font-weight:800;border-radius:10px;min-height:44px;padding:0 18px;margin-top:6px}
+.standalone .hero,.standalone header{padding-top:calc(max(env(safe-area-inset-top),50px) + 22px)!important}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="in">
+    <div>
+      <a class="home" href="/">← Travel Guido</a>
+      <h1>Aperitivo da Bulla</h1>
+      <p class="lead">Prima di cena ci vediamo da Bulla, a due passi dall'hotel dietro la Torre Mayor: vermut, caña e qualche tapa per cominciare la serata, poi si va a cena.</p>
+    </div>
+    <div class="facts">
+      <div><span>Quando</span><b>Oggi, sabato 5 dicembre</b></div>
+      <div><span>Ora</span><b>19:00</b></div>
+      <div><span>Dove</span><b>Río Elba 52, Cuauhtémoc</b></div>
+      <div><span>Dall'hotel</span><b>5 minuti a piedi</b></div>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="in one">
+    <article class="c">
+      <div class="show"><div class="slides" tabindex="0" aria-label="Foto di Bulla">
+        <img src="img/bulla-0.jpg" alt="L'ingresso di Bulla, con l'insegna illuminata">
+        <img src="img/bulla-1.jpg" alt="La sala piena di gente">
+        <img src="img/bulla-2.jpg" alt="Un tavolo apparecchiato nella sala con la cantina">
+      </div>
+      <button class="nav prev" type="button" aria-label="Foto precedente">‹</button><button class="nav next" type="button" aria-label="Foto successiva">›</button>
+      <div class="dots"><span class="on"></span><span></span><span></span></div></div>
+      <div class="cb">
+        <div class="ch"><span class="num">19</span><div><h3>Bulla Reforma</h3><p class="kind">Tapas spagnole e vermut</p></div></div>
+        <p>Locale spagnolo informale con terrazza, dello chef Pedro Martín. Si ordina al centro: croquetas, tortilla de patatas, jamón ibérico, pan con tomate, e da bere caña, sangria e vermut. Se ci troviamo bene, si possono ordinare anche le porzioni intere.</p>
+        <div><span class="tag">Si va a piedi</span><span class="tag warn">In dieci meglio avvisare</span></div>
+        <div class="pp"><span>A testa (aperitivo)</span><b>circa 500 MXN · ≈ €25</b></div>
+        <dl>
+          <dt>Distanza</dt><dd>circa 400 m, 5 minuti a piedi: è proprio dietro la Torre Mayor</dd>
+          <dt>Orari</dt><dd>sab 13:00–02:00</dd>
+          <dt>Gruppi</dt><dd>Per un tavolo da dieci chiamare o scrivere al +52 55 5086 0230</dd>
+          <dt>Indirizzo</dt><dd>Calle Río Elba 52, Cuauhtémoc</dd>
+        </dl>
+        <a class="mapbtn" href="https://maps.app.goo.gl/7vyuyY2tqBX4D1tJ9" target="_blank" rel="noopener">Apri in Maps</a>
+        <div class="links"><a href="https://bulla.mx/" target="_blank" rel="noopener">Sito</a><a href="https://forbes.com.mx/forbes-life/gourmet-bulla-restaurante-cocina-espanola-cdmx/" target="_blank" rel="noopener">Forbes</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="in">
+    <a class="card-next" href="/cena/" style="color:var(--rosa);font-weight:800;font-size:17px">Dopo si va a cena: vota il posto ›</a>
+  </div>
+</section>
+
+<footer class="band"><div class="in"><a href="/">Travel Guido</a> · foto da Forbes</div></footer>
+
+<script src="/app.js" defer></script>
+<script>
+document.querySelectorAll(".show").forEach(sh=>{
+  const sl=sh.querySelector(".slides"),dots=[...sh.querySelectorAll(".dots span")];
+  const go=d=>{const w=sl.clientWidth,n=sl.children.length,i=Math.round(sl.scrollLeft/w)+d;sl.scrollTo({left:((i+n)%n)*w,behavior:"smooth"})};
+  sh.querySelector(".prev").addEventListener("click",()=>go(-1));
+  sh.querySelector(".next").addEventListener("click",()=>go(1));
+  sl.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"){e.preventDefault();go(-1)}if(e.key==="ArrowRight"){e.preventDefault();go(1)}});
+  sl.addEventListener("scroll",()=>{const i=Math.round(sl.scrollLeft/sl.clientWidth);dots.forEach((d,j)=>d.classList.toggle("on",j===i))},{passive:true});
+});
+</script>
+</body>
+</html>

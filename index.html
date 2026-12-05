@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#d6006f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Travel Guido">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Il programma del viaggio, giorno per giorno.">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icone/favicon.png">
+<link rel="apple-touch-icon" href="/icone/apple-touch-icon.png">
+<title>Travel Guido</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#170b13);--ink:light-dark(#1c1016,#f8eef3);--soft:light-dark(#6b5862,#c9b4c0);--rosa:#d6006f;--oro:#ffa51f;--card:light-dark(#fff5fa,#241520);--line:light-dark(#efd3e1,#3d2534)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;min-height:100vh}
+.band{padding:clamp(28px,5vw,64px) max(5vw,18px)}
+.in{max-width:900px;margin:0 auto}
+header{background:var(--rosa);color:#fff;padding-top:max(clamp(36px,6vw,80px),calc(env(safe-area-inset-top) + 24px))}
+h1{font:400 clamp(40px,7vw,68px)/1 "Young Serif",Georgia,serif;margin:0;letter-spacing:-.02em}
+h1 span{color:var(--oro)}
+.lead{font-size:18px;margin:14px 0 0;max-width:50ch;opacity:.95}
+h2{font:400 26px/1.1 "Young Serif",Georgia,serif;margin:0 0 16px}
+.cards{display:grid;gap:14px}
+.card{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:16px;align-items:center;text-decoration:none;color:inherit;border:1px solid var(--line);background:var(--card);border-radius:16px;overflow:hidden;padding-right:18px;min-height:96px}
+.card img{width:110px;height:100%;min-height:96px;object-fit:cover}
+.card b{font:400 21px/1.15 "Young Serif",Georgia,serif;display:block}
+.card small{color:var(--soft);font-size:14px}
+.card .go{font-size:26px;color:var(--rosa)}
+.card .new{display:inline-block;background:var(--rosa);color:#fff;font-size:12px;font-weight:800;border-radius:99px;padding:1px 8px;margin-bottom:4px}
+.card:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+.soon{color:var(--soft);font-size:15px;margin:18px 0 0}
+footer{color:var(--soft);font-size:14px;padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="in">
+    <h1>Travel <span>Guido</span></h1>
+    <p class="lead">Tutto quello che serve per il viaggio in un posto solo: dove si mangia, cosa si fa e cosa si vota.</p>
+  </div>
+</header>
+<main class="band">
+  <div class="in">
+    <h2>In programma</h2>
+    <div class="cards">
+      <a class="card" href="/cena/">
+        <img src="/cena/img/no20-0.jpg" alt="">
+        <span><span class="new">Si vota</span><b>Cena di sabato 5</b><small>Dieci posti vicino all'hotel, scegliete voi</small></span>
+        <span class="go" aria-hidden="true">›</span>
+      </a>
+    </div>
+    <p class="soon">Le prossime tappe arrivano qui man mano.</p>
+  </div>
+</main>
+<footer class="band"><div class="in">Travel Guido · dicembre 2026</div></footer>
+<script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 (()=>{
-if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch(()=>{});
+if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js",{updateViaCache:"none"}).then(r=>r.update()).catch(()=>{});
 const q=new URLSearchParams(location.search);
 if(q.get("app")==="1"){sessionStorage.setItem("tg_app","1");localStorage.setItem("tg_nobanner","1");history.replaceState(null,"",location.pathname+location.hash)}
 const app=["standalone","fullscreen","minimal-ui","window-controls-overlay"].some(m=>matchMedia(`(display-mode: ${m})`).matches)||navigator.standalone===true||document.referrer.startsWith("android-app://")||sessionStorage.getItem("tg_app")==="1";

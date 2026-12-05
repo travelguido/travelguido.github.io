@@ -3,7 +3,7 @@
   "short_name": "Travel Guido",
   "description": "Il programma del viaggio, giorno per giorno.",
   "lang": "it",
-  "start_url": "/",
+  "start_url": "/?app=1",
   "scope": "/",
   "display": "standalone",
   "background_color": "#e2e2e7",

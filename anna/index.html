@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#d6006f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Travel Guido">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icone/favicon.png">
+<link rel="apple-touch-icon" href="/icone/apple-touch-icon.png">
+<script>if(navigator.standalone||matchMedia("(display-mode: standalone)").matches)document.documentElement.classList.add("standalone")</script>
+<title>Compleanno Anna · Travel Guido</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#170b13);--ink:light-dark(#1c1016,#f8eef3);--soft:light-dark(#6b5862,#c9b4c0);--rosa:#d6006f;--verde:light-dark(#0f5a3e,#5fd1a0);--oro:#ffa51f;--card:light-dark(#fff5fa,#241520);--line:light-dark(#efd3e1,#3d2534)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--rosa)}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1000px;margin:0 auto}
+.hero{background:var(--rosa);color:#fff;padding-top:max(clamp(28px,4vw,56px),env(safe-area-inset-top))}
+.standalone .hero{padding-top:calc(max(env(safe-area-inset-top),50px) + 22px)!important}
+.home{color:#fff;font-weight:800;text-decoration:none;font-size:15px;display:inline-block;margin-bottom:14px;opacity:.9}
+.kick{display:inline-block;background:var(--oro);color:#2a1700;font-weight:800;font-size:13px;border-radius:99px;padding:2px 10px;margin-bottom:10px}
+h1{font:400 clamp(36px,6vw,58px)/1.02 "Young Serif",Georgia,serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font:400 clamp(26px,3vw,34px)/1.1 "Young Serif",Georgia,serif;margin:0 0 6px;text-wrap:balance}
+h3{font:400 21px/1.15 "Young Serif",Georgia,serif;margin:0}
+.lead{font-size:17px;margin:14px 0 0;max-width:60ch}
+.sub{color:var(--soft);margin:0 0 20px;max-width:70ch}
+.show{position:relative;background:#111;border-radius:16px;overflow:hidden;margin-top:-8px}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:16/9}
+.slides::-webkit-scrollbar{display:none}
+.slides img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:22px;display:grid;place-items:center;cursor:pointer}
+.prev{left:8px}.next{right:8px}
+.dots{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.dots span{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5)}
+.dots span.on{background:#fff}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.tile small{display:block;color:var(--soft);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.tile b{display:block;font:400 26px/1.1 "Young Serif",Georgia,serif;color:var(--rosa);margin-top:4px}
+.tile span{font-size:14px;color:var(--soft)}
+.route{margin-top:26px;background:var(--card);border-radius:14px;padding:16px 18px}
+.route svg{width:100%;height:90px;display:block}
+.route svg text{font-family:Figtree,system-ui,sans-serif}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:26px}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 14px;margin:0;font-size:15px}
+dt{color:var(--soft)}
+dd{margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--rosa);color:#fff;text-decoration:none;font-weight:800}
+.btn.alt{background:transparent;color:var(--rosa);border:2px solid var(--rosa)}
+.tip{border-left:4px solid var(--oro);padding:4px 0 4px 14px;margin:0}
+.tip p{margin:4px 0 0;color:var(--soft)}
+.menu{border-top:1px solid var(--line)}
+.sec{margin-top:26px}
+.sec h3{color:var(--rosa);margin-bottom:6px}
+.dish{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.dish b{font-weight:800}
+.dish p{grid-column:1;margin:0;color:var(--soft);font-size:15px}
+.dish em{font-style:normal;font-weight:800;color:var(--ink);white-space:nowrap;grid-row:1;grid-column:2}
+.dish .es{font-size:13px;color:var(--soft);font-style:italic}
+.deg{background:var(--card);border-radius:14px;padding:18px 20px;margin-top:14px}
+.deg ol{margin:10px 0 0;padding-left:22px;display:grid;gap:6px}
+.deg li span{color:var(--soft);font-size:14px}
+.note{font-size:14px;color:var(--soft);margin-top:16px}
+footer{background:var(--verde);color:light-dark(#fff,#08251a);font-size:14px}
+footer a{color:inherit}
+a:focus-visible,button:focus-visible,.slides:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+@media(max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="in">
+    <a class="home" href="/">← Travel Guido</a><br>
+    <span class="kick">Stasera · domenica 6 dicembre</span>
+    <h1>Compleanno di Anna al Balcón del Zócalo</h1>
+    <p class="lead">Si festeggia Anna al sesto piano sopra la piazza del Zócalo, con la Cattedrale illuminata davanti. Cucina messicana contemporanea, musica dal vivo e il menù tradotto qui sotto, così scegliete con calma prima di arrivare.</p>
+  </div>
+</header>
+
+<main class="band">
+  <div class="in">
+    <div class="show">
+      <div class="slides" tabindex="0" aria-label="Foto del Balcón del Zócalo">
+        <img src="img/bz-0.jpg" alt="La terrazza al tramonto con la Cattedrale">
+        <img src="img/bz-1.jpg" alt="Un calice di vino davanti alla Cattedrale">
+        <img src="img/bz-2.jpg" alt="Un piatto servito con la piazza e la bandiera sullo sfondo">
+        <img src="img/bz-3.jpg" alt="La sala del ristorante">
+        <img src="img/bz-4.jpg" alt="Un piatto del menù degustazione">
+      </div>
+      <button class="nav prev" type="button" aria-label="Foto precedente">‹</button><button class="nav next" type="button" aria-label="Foto successiva">›</button>
+      <div class="dots"><span class="on"></span><span></span><span></span><span></span><span></span></div>
+    </div>
+
+    <div class="tiles">
+      <div class="tile"><small>Dall'hotel</small><b>~5,5 km</b><span>20–25 min di Uber</span></div>
+      <div class="tile"><small>A testa</small><b>~1.500 MXN</b><span>≈ €70, alla carta con un drink</span></div>
+      <div class="tile"><small>Degustazione</small><b>1.850 MXN</b><span>+ 1.650 con i vini</span></div>
+      <div class="tile"><small>Aperto</small><b>12–23</b><span>tutti i giorni, cena fino alle 22:30</span></div>
+    </div>
+
+    <div class="route" aria-label="Percorso dall'hotel al ristorante">
+      <svg viewBox="0 0 600 90" preserveAspectRatio="none" role="img" aria-label="Dal Marquis Reforma al Zócalo, circa 5,5 km lungo Reforma e il centro storico">
+        <line x1="30" y1="45" x2="570" y2="45" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10" style="color:var(--soft)"/>
+        <circle cx="30" cy="45" r="11" fill="var(--oro)" stroke="var(--ink)" stroke-width="2"/>
+        <circle cx="300" cy="45" r="6" fill="var(--soft)"/>
+        <circle cx="570" cy="45" r="13" fill="var(--rosa)" stroke="var(--ink)" stroke-width="2"/>
+        <text x="30" y="20" font-size="14" font-weight="800" fill="var(--ink)">Marquis</text>
+        <text x="300" y="80" font-size="13" text-anchor="middle" fill="var(--soft)">Reforma → Juárez → 5 de Mayo</text>
+        <text x="570" y="20" font-size="14" font-weight="800" text-anchor="end" fill="var(--ink)">Balcón del Zócalo</text>
+      </svg>
+    </div>
+
+    <div class="grid2">
+      <div>
+        <h2>Le cose pratiche</h2>
+        <dl>
+          <dt>Indirizzo</dt><dd>Av. 5 de Mayo 61, 6° piano, Centro Histórico</dd>
+          <dt>Come si entra</dt><dd>Dall'ingresso dell'Hotel Zócalo Central: in reception vi mandano all'ascensore</dd>
+          <dt>Orari</dt><dd>lun–dom 12:00–23:00, ultima prenotazione cena 22:30</dd>
+          <dt>Telefono</dt><dd><a href="tel:+525551305134">+52 55 5130 5134</a></dd>
+          <dt>Email</dt><dd><a href="mailto:concierge.bz@centralhoteles.com">concierge.bz@centralhoteles.com</a></dd>
+          <dt>WhatsApp</dt><dd>non ne hanno uno ufficiale</dd>
+          <dt>Abbigliamento</dt><dd>casual elegante</dd>
+          <dt>Gruppi</dt><dd>OpenTable arriva a 20, ma per dieci meglio chiamare; hanno anche una sala privata</dd>
+        </dl>
+        <div class="btns">
+          <a class="btn" href="https://opentable.co.uk/r/el-balcon-del-zocalo-ciudad-de-mexico" target="_blank" rel="noopener">Prenota su OpenTable</a>
+          <a class="btn alt" href="tel:+525551305134">Chiama</a>
+          <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=Balc%C3%B3n+del+Z%C3%B3calo+5+de+Mayo+61" target="_blank" rel="noopener">Maps</a>
+        </div>
+      </div>
+      <div>
+        <h2>Per il compleanno</h2>
+        <div class="tip"><b>Ditelo quando prenotate</b><p>Chiedete un tavolo unico vicino alla vetrata o in terrazza e avvisate che è il compleanno di Anna: così il dolce arriva con la candelina.</p></div>
+        <div class="tip" style="margin-top:14px"><b>Il momento giusto</b><p>La vista sulla Cattedrale dà il meglio appena fa buio, quando si accendono le luci della piazza.</p></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section class="band menu" id="menu">
+  <div class="in">
+    <h2>Il menù, in italiano</h2>
+    <p class="sub">Cucina messicana contemporanea. I piatti sono quelli del menù sul sito del ristorante; i prezzi sono in pesos e vengono da OpenTable, quindi possono cambiare di poco.</p>
+
+    <div class="sec"><h3>Antipasti</h3>
+      <div class="dish"><b>Cuori di lattuga idroponica</b><em>275</em><p>con pera, formaggio Ocosingo, pancetta e salsa macha della casa</p></div>
+      <div class="dish"><b>Ceviche vegetale</b><em>295</em><p>con leche de tigre e cocco tostato, servito con tre tostadas della casa</p></div>
+      <div class="dish"><b>Tostadas di polpo</b> <span class="es">2 pezzi</span><em>450</em><p>con insalata Ensenada, maionese di cavallette, pomodorini, avocado e peperoncino fritto</p></div>
+      <div class="dish"><b>Quesadillas di platano</b> <span class="es">2 pezzi</span><em>350</em><p>con mole nero di Oaxaca, fagioli all'hoja santa e sesamo</p></div>
+      <div class="dish"><b>Crostini di filetto di manzo di Sonora</b> <span class="es">2 pezzi</span><em>450</em><p>su pane a lievito madre, aioli di formiche chicatanas, limone e parmigiano</p></div>
+      <div class="dish"><b>Gyoza di cochinita pibil</b> <span class="es">8 pezzi</span><em>475</em><p>maiale marinato dello Yucatán, salsa piccante xnipec, maionese di cipolla rossa e coriandolo</p></div>
+      <div class="dish"><b>Bao al vapore con pancetta al pastor</b> <span class="es">2 pezzi</span><em>420</em><p>con relish di ananas, jícama e cetriolo, crema di avocado e salsa rossa</p></div>
+      <div class="dish"><b>Fideo seco affumicato</b><em>390</em><p>spaghettini secchi alla messicana con chicharrón di filetto, avocado, formaggio, panna e chile pasilla fritto</p></div>
+    </div>
+
+    <div class="sec"><h3>Dal mais</h3>
+      <div class="dish"><b>Sopa de tortilla</b><em>290</em><p>la classica zuppa di tortilla, con prezzemolo fritto</p></div>
+      <div class="dish"><b>Tetela di fagioli</b><em>320</em><p>triangolo di mais ripieno di fagioli in adobo, con stufato di huitlacoche (il "tartufo" del mais)</p></div>
+      <div class="dish"><b>Sopes di totoaba al chipotle</b> <span class="es">2 pezzi</span><em>390</em><p>pesce del Pacifico su base di mais blu, panna, avocado, formaggio e katsuobushi</p></div>
+      <div class="dish"><b>Costras di gamberi</b> <span class="es">2 pezzi</span><em>460</em><p>formaggio croccante su tortilla di farina fatta in casa, con machaca, gamberi e insalata som tum</p></div>
+      <div class="dish"><b>Tacos di picanha</b> <span class="es">2 pezzi</span><em>475</em><p>con salsa sriracha alle arachidi, chorizo alla griglia, cipollotto e avocado</p></div>
+      <div class="dish"><b>Tacos di anatra</b> <span class="es">2 pezzi</span><em>450</em><p>anatra confit su tortilla di farina, salsa di prugne e chile pasilla, insalata di jícama</p></div>
+      <div class="dish"><b>Tlayuda con escamoles</b><em>1.150</em><p>la grande tortilla di Oaxaca con uova di formica al burro, purè di fave, nopales e spirulina. Per i curiosi</p></div>
+    </div>
+
+    <div class="sec"><h3>Piatti principali</h3>
+      <div class="dish"><b>Risotto all'avocado</b><em>510</em><p>con asparagi, portulaca, formaggio Ocosingo e spirulina. Con gamberi: 650</p></div>
+      <div class="dish"><b>Polpo marinato alla brace</b><em>850</em><p>con riso biryani alla frutta secca, salsa fresca di avocado e ananas</p></div>
+      <div class="dish"><b>Ramen di gamberi</b><em>620</em><p>con alga wakame, pancetta, uovo di quaglia, erba cipollina, menta e basilico</p></div>
+      <div class="dish"><b>Totoaba "a la talla" stile Acapulco</b><em>720</em><p>pesce di pesca sostenibile alla brace, con picadita di mais, salsa, panna ed erbe fresche</p></div>
+      <div class="dish"><b>Petto di vitello al forno</b><em>750</em><p>disossato, con salsa alla birra e miso, cipolla glassata e tortillas blu</p></div>
+      <div class="dish"><b>Stinco di maiale al recado negro</b><em>750</em><p>marinatura nera dello Yucatán, fagioli ayocote e cipolla rossa in agrodolce</p></div>
+      <div class="dish"><b>Filetto di manzo di Sonora</b><em>950</em><p>con fiori di zucca in tempura, riduzione di mole de olla e millefoglie di patate</p></div>
+      <div class="dish"><b>New York prime alla brace</b><em>1.350</em><p>con esquites (mais saltato), asparagi, sale di Colima e olio all'aglio tostato</p></div>
+    </div>
+
+    <div class="sec"><h3>Dolci</h3>
+      <div class="dish"><b>Mamey caramellato</b><p>con crème brûlée di semi di mamey e gelato allo yogurt greco</p></div>
+      <div class="dish"><b>Crema di ricotta e caffè de olla</b><p>tipo tiramisù: savoiardi bagnati nel caffè alla cannella e cioccolato di Oaxaca</p></div>
+      <div class="dish"><b>Fragole con panna</b><p>panna cotta alla vaniglia ripiena di fragole, meringa al lampone, sorbetto alla fragola (senza glutine)</p></div>
+      <div class="dish"><b>Cheesecake basca</b><p>con formaggio Idiazábal e menonita di Chihuahua, arancia, caramello e maracuja</p></div>
+      <div class="dish"><b>Amalia</b><p>torta di banana, mou alla banana, mousse al cioccolato fondente, nocciole e gelato alla banana. Candidata per la candelina</p></div>
+    </div>
+
+    <div class="sec"><h3>Menù degustazione "Artificial"</h3>
+      <div class="deg">
+        <b>1.850 MXN a testa · abbinamento vini e distillati 1.650 MXN</b>
+        <ol>
+          <li>Bonbon liquido di aguachile all'avocado <span>con burro di cacao</span></li>
+          <li>Tostada di guanábana <span>con maionese di wagyu e capasanta</span></li>
+          <li>Quesadilla fritta <span>con epazote, formaggio, huitlacoche e chicharrón</span></li>
+          <li>Risotto di barbabietola e vino rosso <span>con pera e formaggio Ocosingo</span></li>
+          <li>Burro di stagione e panino a lievito madre</li>
+          <li>Gnocchi di pane raffermo <span>con escamoles al burro, vongole e baccalà confit</span></li>
+          <li>Mole con pollo <span>"il miglior piatto del mondo", secondo loro</span></li>
+          <li>Aria ghiacciata di ibisco, lime e ciliegie</li>
+          <li>Opera al cacao 80% e nocciole</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="sec"><h3>Qualche cocktail</h3>
+      <div class="dish"><b>Naked and Famous</b><p>mezcal, Chartreuse gialla e Aperol</p></div>
+      <div class="dish"><b>Luna de miel</b><p>rum invecchiato, idromele, pesca arrostita e miele</p></div>
+      <div class="dish"><b>Loco Blanco</b><p>tequila, liquore ai fiori di sambuco, cocco e scorza di limone</p></div>
+      <div class="dish"><b>Espresso martini</b><p>vodka, liquore di caffè e mais, espresso</p></div>
+    </div>
+    <p class="note">Il menù può cambiare con la stagione: per allergie o piatti vegetariani chiedete al cameriere.</p>
+  </div>
+</section>
+
+<footer class="band"><div class="in"><a href="/">Travel Guido</a> · foto da OpenTable e Time Out · menù dal sito del ristorante</div></footer>
+
+<script src="/app.js" defer></script>
+<script>
+document.querySelectorAll(".show").forEach(sh=>{
+  const sl=sh.querySelector(".slides"),dots=[...sh.querySelectorAll(".dots span")];
+  const go=d=>{const w=sl.clientWidth,n=sl.children.length,i=Math.round(sl.scrollLeft/w)+d;sl.scrollTo({left:((i+n)%n)*w,behavior:"smooth"})};
+  sh.querySelector(".prev").addEventListener("click",()=>go(-1));
+  sh.querySelector(".next").addEventListener("click",()=>go(1));
+  sl.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"){e.preventDefault();go(-1)}if(e.key==="ArrowRight"){e.preventDefault();go(1)}});
+  sl.addEventListener("scroll",()=>{const i=Math.round(sl.scrollLeft/sl.clientWidth);dots.forEach((d,j)=>d.classList.toggle("on",j===i))},{passive:true});
+});
+</script>
+</body>
+</html>

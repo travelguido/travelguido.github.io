@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#d6006f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Travel Guido">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icone/favicon.png">
+<link rel="apple-touch-icon" href="/icone/apple-touch-icon.png">
+<script>if(navigator.standalone||matchMedia("(display-mode: standalone)").matches)document.documentElement.classList.add("standalone")</script>
+<title>Cena da Rosetta · Travel Guido</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#170b13);--ink:light-dark(#1c1016,#f8eef3);--soft:light-dark(#6b5862,#c9b4c0);--rosa:#d6006f;--verde:light-dark(#0f5a3e,#5fd1a0);--oro:#ffa51f;--card:light-dark(#fff5fa,#241520);--line:light-dark(#efd3e1,#3d2534)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--rosa)}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1000px;margin:0 auto}
+.hero{background:var(--rosa);color:#fff;padding-top:max(clamp(28px,4vw,56px),env(safe-area-inset-top))}
+.standalone .hero{padding-top:calc(max(env(safe-area-inset-top),50px) + 22px)!important}
+.home{color:#fff;font-weight:800;text-decoration:none;font-size:15px;display:inline-block;margin-bottom:14px;opacity:.9}
+.kick{display:inline-block;background:var(--oro);color:#2a1700;font-weight:800;font-size:13px;border-radius:99px;padding:2px 10px;margin-bottom:10px}
+h1{font:400 clamp(36px,6vw,58px)/1.02 "Young Serif",Georgia,serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font:400 clamp(26px,3vw,34px)/1.1 "Young Serif",Georgia,serif;margin:0 0 6px;text-wrap:balance}
+h3{font:400 21px/1.15 "Young Serif",Georgia,serif;margin:0}
+.lead{font-size:17px;margin:14px 0 0;max-width:60ch}
+.sub{color:var(--soft);margin:0 0 20px;max-width:70ch}
+.show{position:relative;background:#111;border-radius:16px;overflow:hidden;margin-top:-8px}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:16/9}
+.slides::-webkit-scrollbar{display:none}
+.slides img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:22px;display:grid;place-items:center;cursor:pointer}
+.prev{left:8px}.next{right:8px}
+.dots{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.dots span{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5)}
+.dots span.on{background:#fff}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.tile small{display:block;color:var(--soft);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.tile b{display:block;font:400 26px/1.1 "Young Serif",Georgia,serif;color:var(--rosa);margin-top:4px}
+.tile span{font-size:14px;color:var(--soft)}
+.route{margin-top:26px;background:var(--card);border-radius:14px;padding:16px 18px}
+.route svg{width:100%;height:90px;display:block}
+.route svg text{font-family:Figtree,system-ui,sans-serif}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:26px}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 14px;margin:0;font-size:15px}
+dt{color:var(--soft)}
+dd{margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--rosa);color:#fff;text-decoration:none;font-weight:800}
+.btn.alt{background:transparent;color:var(--rosa);border:2px solid var(--rosa)}
+.grid2.one{grid-template-columns:minmax(0,1fr)}
+.tip{border-left:4px solid var(--oro);padding:4px 0 4px 14px;margin:0}
+.tip p{margin:4px 0 0;color:var(--soft)}
+.menu{border-top:1px solid var(--line)}
+.sec{margin-top:26px}
+.sec h3{color:var(--rosa);margin-bottom:6px}
+.dish{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.dish b{font-weight:800}
+.dish p{grid-column:1;margin:0;color:var(--soft);font-size:15px}
+.dish em{font-style:normal;font-weight:800;color:var(--ink);white-space:nowrap;grid-row:1;grid-column:2}
+.dish .es{font-size:13px;color:var(--soft);font-style:italic}
+.deg{background:var(--card);border-radius:14px;padding:18px 20px;margin-top:14px}
+.deg ol{margin:10px 0 0;padding-left:22px;display:grid;gap:6px}
+.deg li span{color:var(--soft);font-size:14px}
+.note{font-size:14px;color:var(--soft);margin-top:16px}
+footer{background:var(--verde);color:light-dark(#fff,#08251a);font-size:14px}
+footer a{color:inherit}
+a:focus-visible,button:focus-visible,.slides:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+@media(max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}}
+.alert{background:light-dark(#fff1dc,#3a2608);border:2px solid var(--oro);border-radius:14px;padding:16px 18px;margin-top:22px}
+.alert b{color:light-dark(#8a4b00,#ffc46b)}
+.alert p{margin:6px 0 0}
+.book{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:22px}
+.book code{font:700 15px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.02em}
+.range{font-weight:800;color:var(--rosa);font-size:15px;margin:-2px 0 6px}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="in">
+    <a class="home" href="/">← Travel Guido</a><br>
+    <span class="kick">Stasera · lunedì 7 dicembre · ore 22:00</span>
+    <h1>Cena da Rosetta</h1>
+    <p class="lead">Si chiude in bellezza nella villa di Elena Reygadas a Roma Norte, una stella Michelin: sala piena di piante, piatti da dividere al centro, pasta fatta in casa e il pane più famoso della città. Il tavolo è prenotato e confermato.</p>
+  </div>
+</header>
+
+<main class="band">
+  <div class="in">
+    <div class="show">
+      <div class="slides" tabindex="0" aria-label="Foto di Rosetta">
+        <img src="img/rosetta-0.jpg" alt="La sala con gli alberi dipinti e le piante">
+        <img src="img/rosetta-1.jpg" alt="La sala principale con il lucernario">
+        <img src="img/rosetta-2.jpg" alt="Tavoli apparecchiati sotto le piante">
+        <img src="img/rosetta-4.jpg" alt="Una saletta con il camino">
+        <img src="img/rosetta-3.jpg" alt="La chef Elena Reygadas">
+      </div>
+      <button class="nav prev" type="button" aria-label="Foto precedente">‹</button><button class="nav next" type="button" aria-label="Foto successiva">›</button>
+      <div class="dots"><span class="on"></span><span></span><span></span><span></span><span></span></div>
+    </div>
+
+    <div class="tiles">
+      <div class="tile"><small>Ora</small><b>22:00</b><span>lunedì 7 dicembre</span></div>
+      <div class="tile"><small>Siamo</small><b>12</b><span>sala interna</span></div>
+      <div class="tile"><small>Caparra</small><b>700 MXN</b><span>a testa, scalata dal conto</span></div>
+      <div class="tile"><small>Dall'hotel</small><b>~2,7 km</b><span>10–12 min di Uber</span></div>
+    </div>
+
+    <div class="alert">
+      <b>Importante sulla caparra</b>
+      <p>Si può disdire o cambiare la prenotazione con il rimborso solo fino a 5 ore prima, quindi entro le 17:00 di oggi. Dopo, se qualcuno non si presenta, i suoi 700 pesos non vengono restituiti. Non c'è una spesa minima: la caparra viene semplicemente scalata dal conto finale.</p>
+    </div>
+
+    <div class="book">
+      <dl>
+        <dt>Prenotazione</dt><dd>12 persone a nome di Guido Carenza, sala interna</dd>
+        <dt>Conferma</dt><dd><code>TOCK-R-MOY9K8CR</code></dd>
+        <dt>Indirizzo</dt><dd>Colima 166, Roma Norte</dd>
+        <dt>Orari</dt><dd>lunedì cena 18:30–23:00</dd>
+        <dt>Telefono</dt><dd><a href="tel:+525555337804">+52 55 5533 7804</a></dd>
+        <dt>WhatsApp</dt><dd><a href="https://wa.me/525539314702" target="_blank" rel="noopener">+52 55 3931 4702</a></dd>
+        <dt>Abbigliamento</dt><dd>casual elegante</dd>
+      </dl>
+      <div class="btns">
+        <a class="btn" href="https://maps.app.goo.gl/icKcDtrBtksoT8bH8" target="_blank" rel="noopener">Apri in Maps</a>
+        <a class="btn alt" href="https://wa.me/525539314702" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn alt" href="tel:+525555337804">Chiama</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section class="band menu" id="menu">
+  <div class="in">
+    <h2>Il menù, in italiano</h2>
+    <p class="sub">È il menù del 5 dicembre pubblicato sul sito di Rosetta, che cambia spesso. Sul sito non ci sono i prezzi: le fasce in rosa e i pochi prezzi accanto ai piatti vengono da articoli del 2024, quindi oggi potrebbero essere un po' più alti. Si spende in media sui 1.500–2.000 pesos a testa con il vino (stima).</p>
+
+    <div class="sec"><h3>Antipasti</h3>
+      <p class="range">circa 240–400 MXN</p>
+      <div class="dish"><b>Sardine marinate</b><p>con pesto di erbe e cipolla rossa</p></div>
+      <div class="dish"><b>Capasanta "margarita"</b><p>con leche de tigre di mais cacahuazintle</p></div>
+      <div class="dish"><b>Insalata di pere e pecorino</b><p>con foglia di avocado</p></div>
+      <div class="dish"><b>Indivia</b><p>con limone sotto sale, mandorle e pixtle (seme di mamey tostato)</p></div>
+      <div class="dish"><b>Tomatillos e nopales</b><em>305</em><p>con piloncillo (zucchero di canna), formaggio di Ocosingo e chile meco</p></div>
+      <div class="dish"><b>Insalata di fagiolini, fave e patate</b><p>con parmigiano</p></div>
+      <div class="dish"><b>Pane di mais e cenere</b><p>con burro alle formiche chicatanas</p></div>
+      <div class="dish"><b>Mole bianco</b><p>con carote fermentate</p></div>
+      <div class="dish"><b>Tacos di cavolo riccio</b><p>con pipián di pistacchi e romeritos (erba selvatica)</p></div>
+      <div class="dish"><b>Tamal di mais e huitlacoche</b><p>con panna affumicata</p></div>
+    </div>
+
+    <div class="sec"><h3>Paste e zuppe</h3>
+      <p class="range">circa 270–580 MXN</p>
+      <div class="dish"><b>Minestrone di verdure</b></div>
+      <div class="dish"><b>Chileatole</b><p>zuppa di mais tenero con epazote e avocado</p></div>
+      <div class="dish"><b>Gnocchi di patate</b><p>con Taleggio e radicchio</p></div>
+      <div class="dish"><b>Orecchiette di grano saraceno</b><p>con fagioli affumicati e cavolini di Bruxelles</p></div>
+      <div class="dish"><b>Risotto con esquites</b><p>mais saltato e formaggio cotija</p></div>
+      <div class="dish"><b>Ravioli di short rib</b><p>con carota e chile serrano</p></div>
+      <div class="dish"><b>Tagliolini al chile cascabel</b><p>con escamoles (uova di formica) e brodo di gamberi</p></div>
+      <div class="dish"><b>Pansotti al Taleggio</b><p>con spugnole fresche</p></div>
+      <div class="dish"><b>Tagliatelle con salsiccia italiana</b><p>e chile de árbol</p></div>
+      <div class="dish"><b>Pappardelle ai fegatini di pollo</b><p>e salvia</p></div>
+      <div class="dish"><b>Tagliatelle al tartufo bianco</b><p>prezzo a parte, di solito molto più alto</p></div>
+      <div class="dish"><b>Risotto al tartufo bianco</b><p>prezzo a parte, di solito molto più alto</p></div>
+    </div>
+
+    <div class="sec"><h3>Secondi</h3>
+      <p class="range">circa 315–700 MXN</p>
+      <div class="dish"><b>Tamal di patata dolce</b><em>315</em><p>con salsa macha e siero di latte</p></div>
+      <div class="dish"><b>Topinambur</b><p>con romesco rosso, cavolini di Bruxelles e portulaca</p></div>
+      <div class="dish"><b>Huachinango (dentice rosso)</b><p>con ananas, salsa di arachidi e xoconostle (fico d'india acidulo)</p></div>
+      <div class="dish"><b>Branzino in crosta di sale</b><p>con portulaca e salicornia</p></div>
+      <div class="dish"><b>Flat iron di manzo</b><p>con purè di patate, huitlacoche e spugnole fresche</p></div>
+      <div class="dish"><b>Maialino al forno</b><p>con purè di patata dolce, guava e salsa di achiote</p></div>
+    </div>
+
+    <div class="sec"><h3>Dolci</h3>
+      <p class="range">circa 250–310 MXN</p>
+      <div class="dish"><b>Bleu d'Auvergne</b><p>formaggio erborinato con pere al vino rosso e noci pecan</p></div>
+      <div class="dish"><b>Erbe fresche</b><p>con gelato al rosmarino e olio d'oliva</p></div>
+      <div class="dish"><b>Gelatina di miele Tsitsilché</b><em>305</em><p>con pesca e gelato al burro nocciola</p></div>
+      <div class="dish"><b>Hoja santa e cacao bianco criollo</b></div>
+      <div class="dish"><b>Tres leches di mamey</b><p>con pixtle</p></div>
+    </div>
+
+    <p class="note">I piatti si dividono al centro: in dodici conviene ordinare tanti antipasti e paste per tutti. Per allergie o piatti vegetariani chiedete al cameriere.</p>
+  </div>
+</section>
+
+<footer class="band"><div class="in"><a href="/">Travel Guido</a> · menù dal sito di Rosetta · foto da Time Out e OpenTable</div></footer>
+<script src="/app.js" defer></script>
+<script>
+document.querySelectorAll(".show").forEach(sh=>{
+  const sl=sh.querySelector(".slides"),dots=[...sh.querySelectorAll(".dots span")];
+  const go=d=>{const w=sl.clientWidth,n=sl.children.length,i=Math.round(sl.scrollLeft/w)+d;sl.scrollTo({left:((i+n)%n)*w,behavior:"smooth"})};
+  sh.querySelector(".prev").addEventListener("click",()=>go(-1));
+  sh.querySelector(".next").addEventListener("click",()=>go(1));
+  sl.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"){e.preventDefault();go(-1)}if(e.key==="ArrowRight"){e.preventDefault();go(1)}});
+  sl.addEventListener("scroll",()=>{const i=Math.round(sl.scrollLeft/sl.clientWidth);dots.forEach((d,j)=>d.classList.toggle("on",j===i))},{passive:true});
+});
+</script>
+</body>
+</html>

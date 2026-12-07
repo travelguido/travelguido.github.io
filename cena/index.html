@@ -123,14 +123,14 @@ footer a{color:inherit}
 <section class="band strip" aria-label="Distanze dall'hotel">
   <div class="in">
     <div class="fig"><svg id="svg" role="img" aria-label="Distanza di ogni ristorante dall'hotel"></svg></div>
-    <p class="cap">Quanto sono lontani dall'hotel. Nella parte verde ci si arriva a piedi in un quarto d'ora; per gli altri bastano 8–12 minuti di Uber. Toccate un numero o una lettera per andare alla scheda.</p>
+    <p class="cap">Quanto sono lontani dall'hotel. Nella parte verde ci si arriva a piedi in un quarto d'ora; per gli altri si prende un Uber (8–20 minuti). Toccate un numero o una lettera per andare alla scheda.</p>
   </div>
 </section>
 
 <section class="band" id="nuove">
   <div class="in">
-    <h2>Quattro nuove idee</h2>
-    <p class="sub">Aggiunte all'ultimo, divise tra quelle dove si va a piedi e quelle dove serve un Uber. Le trovate con le lettere A–D sul grafico e nel voto.</p>
+    <h2>Cinque nuove idee</h2>
+    <p class="sub">Aggiunte all'ultimo, divise tra quelle dove si va a piedi e quelle dove serve un Uber. Le trovate con le lettere A–E sul grafico e nel voto.</p>
     <div id="nuovi"></div>
   </div>
 </section>
@@ -193,8 +193,10 @@ const N=[
 {id:"toledo",n:"Toledo Rooftop",k:"Terrazza con vista su Reforma",d:0.8,walk:"10 min a piedi",pp:800,h:"sab 13:00–24:00",g:"Ci sta bene un gruppo; OpenTable fino a 20, per dieci meglio chiamare",why:"Ultimo piano di un palazzo della Juárez, pieno di piante, con i grattacieli di Reforma davanti. Cucina messicana e di mare, cocktail e ogni tanto chef ospiti nel weekend.",addr:"Toledo 39, Juárez",tel:"+525559294344",img:["toledo-0","toledo-1","toledo-2","toledo-3"],l:[["Prenota su OpenTable","https://www.opentable.ca/r/toledo-rooftop-ciudad-de-mexico"],["Reservándonos","https://reservandonos.com/en/place/toledo-rooftop-la-juarez"]]},
 {id:"filigrana",n:"Filigrana",k:"Cucina d'autore di Martha Ortiz",d:2.0,walk:"9 min di Uber",pp:900,h:"sab cena 18:00–23:00",g:"OpenTable fino a 20, per dieci meglio chiamare",why:"Il locale della chef Martha Ortiz a Roma Norte: vetrate, divanetti viola e un albero in mezzo alla sala. Gorditas di mais, riso ai fiori di zucca, maiale con mole rosa e dolci da fotografare.",addr:"Veracruz 62, Roma Norte",tel:"+525543983137",img:["filigrana-0","filigrana-1","filigrana-2","filigrana-3"],l:[["Prenota su OpenTable","https://www.opentable.com/r/filigrana-ciudad-de-mexico"],["Time Out","https://www.timeoutmexico.mx/ciudad-de-mexico/restaurantes/filigrana"],["Michelin","https://guide.michelin.com/es/es/ciudad-de-mexico/cuauhtemoc_1995126/restaurante/filigrana"]]},
 {id:"balmori",n:"Balmori Rooftop",k:"Terrazza cocktail a Roma Norte",d:2.7,walk:"11 min di Uber",pp:600,h:"sab 13:30–01:30 (da confermare)",g:"Niente prenotazione online: chiamare, senza prenotazione si finisce al bancone",why:"Terrazza su un tetto di Roma Norte con piante e musica, più bar che ristorante: cocktail col mezcal, birre e piatti da dividere. Bello per una serata allegra, meno per cenare con calma.",addr:"Zacatecas 139, Roma Norte",tel:"+525552641757",img:["balmori-0","balmori-1","balmori-2","balmori-3"],l:[["Time Out","https://www.timeoutmexico.mx/ciudad-de-mexico/bares-y-cantinas/balmori-roofbar"],["Rooftop Guide","https://therooftopguide.com/rooftop-bars-in-mexico-city/balmori-roofbar.html"]],warn:"Info meno recenti, chiamare prima"}
+,
+{id:"azul",n:"Azul Histórico",k:"Cucina messicana tradizionale",d:5.0,walk:"18–20 min di Uber",pp:650,h:"sab 13:00–23:00",g:"Per un tavolo da dieci scrivere su WhatsApp o chiamare",why:"Nel patio coperto di un palazzo del centro storico, tra alberi, lanterne e tavoli di legno, a due passi da via Madero. È il locale dello chef Ricardo Muñoz Zurita: mole, cochinita pibil, pesce tikin xic e piatti delle varie regioni, fatti come si deve.",addr:"Isabel la Católica 30, Centro Histórico",tel:"+525555101316",wa:"525578729108",img:["azul-0","azul-1","azul-2","azul-3","azul-4"],l:[["Sito","https://www.azul.rest/azul-historico"]],warn:"Il più lontano, ma vale il giro"}
 ];
-N.forEach((r,i)=>r.lab="ABCD"[i]);R.forEach((r,i)=>{r.lab=String(i+1);r.i=i});
+N.forEach((r,i)=>r.lab="ABCDE"[i]);R.forEach((r,i)=>{r.lab=String(i+1);r.i=i});
 const ALL=[...N,...R];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const mxn=v=>v.toLocaleString("it-IT");
@@ -213,7 +215,7 @@ ${r.img.length>1?`<button class="nav prev" type="button" aria-label="Foto preced
 <dl><dt>Distanza</dt><dd>circa ${String(r.d).replace(".",",")} km, ${esc(r.walk)}</dd><dt>Orari</dt><dd>${esc(r.h)}</dd><dt>Gruppi</dt><dd>${esc(r.g)}</dd><dt>Indirizzo</dt><dd>${esc(r.addr)}</dd>${r.tel?`<dt>Telefono</dt><dd><a href="tel:${r.tel}">${r.tel.replace(/^\+52(\d{2})(\d{4})(\d{4})$/,"+52 $1 $2 $3")}</a>${r.wa?` · <a href="https://wa.me/${r.wa}" target="_blank" rel="noopener">WhatsApp</a>`:""}</dd>`:""}</dl>
 <div class="links">${r.l.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("")}</div></div></article>`;
 $("list").innerHTML=R.map(card).join("");
-$("nuovi").innerHTML=[["A piedi","Sotto i 15 minuti dall'hotel",N.filter(r=>r.d<=1.7)],["Con un Uber breve","8–12 minuti di macchina",N.filter(r=>r.d>1.7)]].map(([t,sub,arr])=>`<h3 class="grp">${t} <small>${sub}</small></h3><div class="list">${arr.map(card).join("")}</div>`).join("");
+$("nuovi").innerHTML=[["A piedi","Sotto i 15 minuti dall'hotel",N.filter(r=>r.d<=1.7)],["In Uber","da 8 a 20 minuti di macchina",N.filter(r=>r.d>1.7)]].map(([t,sub,arr])=>`<h3 class="grp">${t} <small>${sub}</small></h3><div class="list">${arr.map(card).join("")}</div>`).join("");
 
 document.querySelectorAll(".show").forEach(sh=>{
   const sl=sh.querySelector(".slides"),dots=[...sh.querySelectorAll(".dots span")];
@@ -226,7 +228,7 @@ document.querySelectorAll(".show").forEach(sh=>{
 
 const s=$("svg");
 const draw=()=>{
-  const W=s.clientWidth,H=s.clientHeight,narrow=W<520,ml=narrow?24:40,mr=narrow?20:40,max=3,y=H/2;
+  const W=s.clientWidth,H=s.clientHeight,narrow=W<520,ml=narrow?24:40,mr=narrow?20:40,max=Math.max(3,Math.ceil(Math.max(...ALL.map(r=>r.d)))),y=H/2;
   const x=d=>ml+d/max*(W-ml-mr);
   const order=[...ALL].sort((a,b)=>a.d-b.d);
   const lv=[-1,1,-2,2,-3,3];

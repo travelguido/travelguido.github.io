@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#d6006f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Travel Guido">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icone/favicon.png">
+<link rel="apple-touch-icon" href="/icone/apple-touch-icon.png">
+<script>if(navigator.standalone||matchMedia("(display-mode: standalone)").matches)document.documentElement.classList.add("standalone")</script>
+<title>Cena al Rodizio · Travel Guido</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#170b13);--ink:light-dark(#1c1016,#f8eef3);--soft:light-dark(#6b5862,#c9b4c0);--rosa:#d6006f;--verde:light-dark(#0f5a3e,#5fd1a0);--oro:#ffa51f;--card:light-dark(#fff5fa,#241520);--line:light-dark(#efd3e1,#3d2534)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--rosa)}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1000px;margin:0 auto}
+.hero{background:var(--rosa);color:#fff;padding-top:max(clamp(28px,4vw,56px),env(safe-area-inset-top))}
+.standalone .hero{padding-top:calc(max(env(safe-area-inset-top),50px) + 22px)!important}
+.home{color:#fff;font-weight:800;text-decoration:none;font-size:15px;display:inline-block;margin-bottom:14px;opacity:.9}
+.kick{display:inline-block;background:var(--oro);color:#2a1700;font-weight:800;font-size:13px;border-radius:99px;padding:2px 10px;margin-bottom:10px}
+h1{font:400 clamp(36px,6vw,58px)/1.02 "Young Serif",Georgia,serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font:400 clamp(26px,3vw,34px)/1.1 "Young Serif",Georgia,serif;margin:0 0 6px;text-wrap:balance}
+h3{font:400 21px/1.15 "Young Serif",Georgia,serif;margin:0}
+.lead{font-size:17px;margin:14px 0 0;max-width:60ch}
+.sub{color:var(--soft);margin:0 0 20px;max-width:70ch}
+.show{position:relative;background:#111;border-radius:16px;overflow:hidden;margin-top:-8px}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:16/9}
+.slides::-webkit-scrollbar{display:none}
+.slides img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:22px;display:grid;place-items:center;cursor:pointer}
+.prev{left:8px}.next{right:8px}
+.dots{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.dots span{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5)}
+.dots span.on{background:#fff}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.tile small{display:block;color:var(--soft);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.tile b{display:block;font:400 26px/1.1 "Young Serif",Georgia,serif;color:var(--rosa);margin-top:4px}
+.tile span{font-size:14px;color:var(--soft)}
+.route{margin-top:26px;background:var(--card);border-radius:14px;padding:16px 18px}
+.route svg{width:100%;height:90px;display:block}
+.route svg text{font-family:Figtree,system-ui,sans-serif}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:26px}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 14px;margin:0;font-size:15px}
+dt{color:var(--soft)}
+dd{margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--rosa);color:#fff;text-decoration:none;font-weight:800}
+.btn.alt{background:transparent;color:var(--rosa);border:2px solid var(--rosa)}
+.grid2.one{grid-template-columns:minmax(0,1fr)}
+.tip{border-left:4px solid var(--oro);padding:4px 0 4px 14px;margin:0}
+.tip p{margin:4px 0 0;color:var(--soft)}
+.menu{border-top:1px solid var(--line)}
+.sec{margin-top:26px}
+.sec h3{color:var(--rosa);margin-bottom:6px}
+.dish{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.dish b{font-weight:800}
+.dish p{grid-column:1;margin:0;color:var(--soft);font-size:15px}
+.dish em{font-style:normal;font-weight:800;color:var(--ink);white-space:nowrap;grid-row:1;grid-column:2}
+.dish .es{font-size:13px;color:var(--soft);font-style:italic}
+.deg{background:var(--card);border-radius:14px;padding:18px 20px;margin-top:14px}
+.deg ol{margin:10px 0 0;padding-left:22px;display:grid;gap:6px}
+.deg li span{color:var(--soft);font-size:14px}
+.note{font-size:14px;color:var(--soft);margin-top:16px}
+footer{background:var(--verde);color:light-dark(#fff,#08251a);font-size:14px}
+footer a{color:inherit}
+a:focus-visible,button:focus-visible,.slides:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+@media(max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}}
+.alert{background:light-dark(#fff1dc,#3a2608);border:2px solid var(--oro);border-radius:14px;padding:16px 18px;margin-top:22px}
+.alert b{color:light-dark(#8a4b00,#ffc46b);font-size:18px}
+.alert p{margin:6px 0 0}
+.book{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:22px}
+.hero-img{border-radius:16px;overflow:hidden;margin-top:-8px}
+.hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.range{font-weight:800;color:var(--rosa);font-size:15px;margin:-2px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chips span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:2px 10px;font-size:14px}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="in">
+    <a class="home" href="/">← Travel Guido</a><br>
+    <span class="kick">Stasera · giovedì 10 dicembre · ore 20:30</span>
+    <h1>Cena al Rodizio</h1>
+    <p class="lead">Serata brasiliana al Rodizio del Barceló Maya Palace, sul mare: i camerieri girano tra i tavoli con gli spiedi e tagliano la carne direttamente nel piatto. Per chi non è da carne c'è anche la pasta.</p>
+  </div>
+</header>
+
+<main class="band">
+  <div class="in">
+    <div class="hero-img"><img src="img/rodizio-0.jpg" alt="Il logo del Rodizio, Steak &amp; Pasta"></div>
+
+    <div class="alert">
+      <b>Ritrovo alle 20:15</b>
+      <p>Ci vediamo al secondo piano, sotto la reception, e poi andiamo insieme a cena alle 20:30.</p>
+    </div>
+
+    <div class="tiles">
+      <div class="tile"><small>Ritrovo</small><b>20:15</b><span>2° piano, sotto la reception</span></div>
+      <div class="tile"><small>Cena</small><b>20:30</b><span>Rodizio, Steak &amp; Pasta</span></div>
+      <div class="tile"><small>Dove</small><b>Fronte mare</b><span>Barceló Maya Palace</span></div>
+      <div class="tile"><small>Aperto</small><b>18:30–21:30</b><span>ultimo servizio alle 21:30</span></div>
+    </div>
+
+    <div class="book">
+      <dl>
+        <dt>Abbigliamento</dt><dd>uomini con pantaloni lunghi, scarpe chiuse e camicia o polo (niente canottiere); donne senza ciabatte di plastica né costume</dd>
+        <dt>Per chi ha esigenze</dt><dd>hanno piatti per celiaci e vegetariani: ditelo al cameriere appena seduti</dd>
+      </dl>
+      <div class="btns">
+        <a class="btn" href="https://ntfy.sh/travelguido-avvisi" target="_blank" rel="noopener">Ricevi gli avvisi del gruppo</a>
+        <a class="btn alt" href="https://barcelo.com/en-ww/barcelo-maya-palace/cuisine/rodizio" target="_blank" rel="noopener">Il ristorante</a>
+      </div>
+      <p class="note">Gli avvisi arrivano con ntfy, gratis e senza registrazione: su iPhone serve l'app ntfy, poi ci si iscrive a <b>travelguido-avvisi</b>.</p>
+    </div>
+  </div>
+</main>
+
+<section class="band menu" id="menu">
+  <div class="in">
+    <h2>Il menù, in italiano</h2>
+    <p class="sub">Tradotto dal menù del ristorante. Il menù non riporta prezzi.</p>
+
+    <div class="sec"><h3>Zuppe</h3>
+      <div class="dish"><b>Minestrone</b></div>
+      <div class="dish"><b>Zuppa del giorno</b></div>
+      <div class="dish"><b>Feijoada</b><p>lo stufato brasiliano di fagioli neri e carne di maiale</p></div>
+    </div>
+
+    <div class="sec"><h3>Pasta</h3>
+      <div class="dish"><b>Spaghetti, penne o tagliatelle a scelta</b><p>con il sugo che preferite:<span class="chips"><span>pesto</span><span>bolognese</span><span>quattro formaggi</span><span>burro</span><span>Alfredo (panna e parmigiano)</span><span>carbonara</span><span>puttanesca</span></span></p></div>
+      <div class="dish"><b>Lasagna agli spinaci</b></div>
+      <div class="dish"><b>Ravioli ai funghi porcini</b><p>con salsa di pomodorini, zucchine e tartufo</p></div>
+      <div class="dish"><b>Risotto alla parmigiana</b></div>
+      <div class="dish"><b>Verdure fritte</b></div>
+    </div>
+
+    <div class="sec"><h3>Carni</h3>
+      <div class="dish"><b>Entrecôte</b></div>
+      <div class="dish"><b>Churrasco</b><p>taglio di manzo alla brace brasiliano</p></div>
+      <div class="dish"><b>Filetto di manzo in crosta cajun</b><p>speziato alla maniera della Louisiana</p></div>
+      <div class="dish"><b>Filetto marinato alle erbe aromatiche</b></div>
+      <div class="dish"><b>Costine di manzo</b></div>
+      <div class="dish"><b>Pollo alle erbe aromatiche</b></div>
+    </div>
+
+    <div class="sec"><h3>Gli spiedi che girano tra i tavoli</h3>
+      <p class="range">Il rodizio vero e proprio: dite sì o no man mano che passano</p>
+      <div class="dish"><b>Chorizo verde</b><p>salsiccia speziata alle erbe</p></div>
+      <div class="dish"><b>Coscia di pollo</b></div>
+      <div class="dish"><b>Petto di tacchino</b></div>
+      <div class="dish"><b>Lombo di maiale</b></div>
+      <div class="dish"><b>Noce di vitello</b></div>
+      <div class="dish"><b>Picanha</b><p>il taglio brasiliano più famoso, con la sua copertura di grasso</p></div>
+      <div class="dish"><b>Rib eye</b><p>costata di manzo</p></div>
+    </div>
+
+    <div class="sec"><h3>Dolci</h3>
+      <div class="dish"><b>Cannoli siciliani alla ricotta</b></div>
+      <div class="dish"><b>Torta di mele</b></div>
+      <div class="dish"><b>Alfajor Rodizio</b><p>biscotto sudamericano farcito con dulce de leche</p></div>
+      <div class="dish"><b>Crème caramel</b></div>
+      <div class="dish"><b>Frutta tropicale con gelato</b></div>
+      <div class="dish"><b>Tofu giapponese</b><p>dolce leggero, versione dietetica</p></div>
+      <div class="dish"><b>Tiramisù</b></div>
+    </div>
+    <p class="note">Nel menù del ristorante ogni piatto è segnato con i 14 allergeni (lupini, sedano, arachidi, crostacei, frutta a guscio, glutine, uova, latticini, molluschi, senape, pesce, sesamo, soia, solfiti): per allergie chiedete sempre al cameriere.</p>
+  </div>
+</section>
+
+<footer class="band"><div class="in"><a href="/">Travel Guido</a> · menù e immagine dal ristorante</div></footer>
+
+<script src="/app.js" defer></script>
+</body>
+</html>

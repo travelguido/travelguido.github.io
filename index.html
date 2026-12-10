@@ -46,6 +46,9 @@ footer{color:var(--soft);font-size:14px;padding-bottom:calc(32px + env(safe-area
 .past .cards{padding:0 12px 12px}
 .past .card{background:var(--bg)}
 .past summary:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+.notif{background:var(--card);border:2px solid var(--rosa);border-radius:14px;padding:14px 16px;margin-top:18px}
+.notif p{margin:0;color:var(--ink)}
+.notif .nbtn{margin-top:10px;border:0;border-radius:10px;background:var(--rosa);color:#fff;font:inherit;font-weight:800;min-height:44px;padding:0 18px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -65,7 +68,7 @@ footer{color:var(--soft);font-size:14px;padding-bottom:calc(32px + env(safe-area
         <span class="go" aria-hidden="true">›</span>
       </a>
     </div>
-    <p class="soon"><a href="https://ntfy.sh/travelguido-avvisi" target="_blank" rel="noopener">Ricevi gli avvisi del gruppo sul telefono ›</a></p>
+    <div class="notif" id="notif"></div>
     <details class="past">
       <summary>Lunedì 7 dicembre</summary>
       <div class="cards">
@@ -106,5 +109,6 @@ footer{color:var(--soft);font-size:14px;padding-bottom:calc(32px + env(safe-area
 </main>
 <footer class="band"><div class="in">Travel Guido · dicembre 2026</div></footer>
 <script src="/app.js" defer></script>
+<script src="/notifiche.js" defer></script>
 </body>
 </html>
